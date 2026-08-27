@@ -10,6 +10,8 @@ This repository is the public reproducibility package for a paper on generative 
 
 The release contains the code, configs, manifests, small metric artifacts, and selected figures needed to inspect and reproduce the paper-facing results at several levels of effort.
 
+**Project Page:** [bimilab.github.io/paper-GenPD](https://bimilab.github.io/paper-GenPD/)
+
 ## Overview
 
 The paper uses two evaluation stages:
