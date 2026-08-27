@@ -1,0 +1,13 @@
+model_family: svd
+model_id: stabilityai/stable-video-diffusion-img2vid-xt-1-1
+variant: fp16
+torch_dtype: float16
+
+# SVD is a single-image-conditioned baseline. The wrapper uses only the final
+# conditioning frame (I_9) and generates the 8-frame future rollout.
+num_inference_steps: 25
+decode_chunk_size: 8
+motion_bucket_id: 127
+noise_aug_strength: 0.02
+enable_model_cpu_offload: true
+enable_forward_chunking: true

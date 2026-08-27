@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GenPD Project Page</title>
+
+<style>
+:root{
+  --bg:#0b1220;
+  --bg-grad-1:rgba(61,214,208,.22);
+  --bg-grad-2:rgba(106,167,255,.16);
+  --card-bg-start:rgba(255,255,255,.04);
+  --card-bg-end:rgba(255,255,255,.02);
+  --text:#e7eefc;
+  --muted:#a7b4d0;
+  --border:rgba(255,255,255,.10);
+  --shadow:0 14px 40px rgba(0,0,0,.35);
+  --accent:#3dd6d0;
+  --figure-bg:rgba(0,0,0,.18);
+  --table-bg:rgba(0,0,0,.14);
+  --table-head:rgba(255,255,255,.04);
+  --citation-bg:#0b1220;
+  --citation-text:#e6edf3;
+}
+
+html[data-theme="light"]{
+  --bg:#f4f7fb;
+  --bg-grad-1:rgba(61,214,208,.10);
+  --bg-grad-2:rgba(106,167,255,.10);
+  --card-bg-start:rgba(255,255,255,.90);
+  --card-bg-end:rgba(255,255,255,.78);
+  --text:#10203a;
+  --muted:#5e6f8f;
+  --border:rgba(16,32,58,.12);
+  --shadow:0 12px 30px rgba(16,32,58,.10);
+  --accent:#0f8f97;
+  --figure-bg:rgba(16,32,58,.04);
+  --table-bg:#ffffff;
+  --table-head:rgba(16,32,58,.05);
+  --citation-bg:#eef3fb;
+  --citation-text:#10203a;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, var(--bg-grad-1), transparent 55%),
+    radial-gradient(900px 500px at 85% 0%, var(--bg-grad-2), transparent 50%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  transition:background .25s ease, color .25s ease;
+}
+
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.wrap{
+  width:1100px;
+  max-width:none;
+  margin:0 auto;
+  padding:34px 18px 70px;
+}
+
+.topbar{
+  display:flex;
+  justify-content:flex-end;
+  margin-bottom:14px;
+}
+
+.theme-switch{
+  position:relative;
+  width:138px;
+  height:42px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  background:linear-gradient(180deg,var(--card-bg-start),var(--card-bg-end));
+  color:var(--muted);
+  cursor:pointer;
+  box-shadow:var(--shadow);
+  padding:0;
+  overflow:hidden;
+}
+
+.theme-switch .switch-track{
+  position:absolute;
+  inset:4px;
+  border-radius:999px;
+}
+
+.theme-switch .switch-thumb{
+  position:absolute;
+  top:4px;
+  left:4px;
+  width:64px;
+  height:32px;
+  border-radius:999px;
+  background:rgba(61,214,208,.22);
+  border:1px solid rgba(61,214,208,.38);
+  transition:transform .22s ease, background .22s ease, border-color .22s ease;
+}
+
+html[data-theme="light"] .theme-switch .switch-thumb{
+  transform:translateX(66px);
+  background:rgba(15,143,151,.14);
+  border-color:rgba(15,143,151,.28);
+}
+
+.theme-switch .switch-labels{
+  position:relative;
+  z-index:1;
+  height:100%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  font-size:13px;
+  font-weight:600;
+}
+
+.theme-switch .switch-labels span{
+  text-align:center;
+  transition:color .22s ease;
+}
+
+html[data-theme="dark"] .theme-switch .label-dark,
+html[data-theme="light"] .theme-switch .label-light{
+  color:var(--text);
+}
+
+.hero,
+.card{
+  width:100%;
+  background:linear-gradient(180deg,var(--card-bg-start),var(--card-bg-end));
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+  transition:background .25s ease, border-color .25s ease, color .25s ease;
+}
+
+.hero{
+  box-sizing:border-box;
+  border-radius:18px;
+  padding:40px 30px 30px;
+  margin-bottom:20px;
+}
+
+.hero-inner{
+  width:100%;
+  max-width:none;
+  margin:0;
+}
+
+.hero-badge{
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:10px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.hero-badge .dot{
+  width:8px;
+  height:8px;
+  background:#2ecc71;
+  border-radius:50%;
+}
+
+.hero-badge .status{
+  margin-left:auto;
+  font-size:12px;
+  color:var(--muted);
+}
+
+.hero h1{
+  font-size:34px;
+  line-height:1.25;
+  margin:0 0 14px;
+}
+
+.subtitle{
+  font-size:18px;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+
+.authors{
+  font-size:18px;
+  margin-bottom:4px;
+}
+
+.affiliation{
+  color:var(--muted);
+  margin-bottom:20px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:10px 16px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  background:linear-gradient(180deg,var(--card-bg-start),var(--card-bg-end));
+  color:var(--accent);
+  font-weight:500;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+.btn:hover{
+  text-decoration:none;
+}
+
+.btn svg{
+  width:16px;
+  height:16px;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  flex:none;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+
+.card{
+  border-radius:18px;
+  padding:18px;
+}
+
+.two{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+
+.two > *{
+  min-width:0;
+}
+
+.results-two-column{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  align-items:start;
+}
+
+.results-two-column .card{
+  min-width:0;
+}
+
+.results-two-column .figure{
+  padding:10px;
+}
+
+.section-title{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:6px;
+}
+
+.dot{
+  width:10px;
+  height:10px;
+  border-radius:999px;
+  background:var(--accent);
+  box-shadow:0 0 0 4px rgba(61,214,208,.12);
+}
+
+.figure{
+  margin-top:14px;
+  padding:14px;
+  border-radius:14px;
+  background:var(--figure-bg);
+  border:1px solid var(--border);
+}
+
+.figure img{
+  width:100%;
+  border-radius:12px;
+  display:block;
+}
+
+.figure.large img{
+  border-radius:10px;
+}
+
+.figcap{
+  margin-top:8px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.divider{
+  height:1px;
+  background:var(--border);
+  margin:14px 0;
+}
+
+.pill-row{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:10px;
+  margin-top:12px;
+}
+
+.compact-pills{
+  grid-template-columns:repeat(2, 1fr);
+}
+
+.pill-box{
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px;
+}
+
+.pill-title{
+  font-size:12px;
+  color:var(--muted);
+  margin-bottom:4px;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+
+.pill-text{
+  font-size:14px;
+  color:var(--text);
+  font-weight:500;
+  overflow-wrap:anywhere;
+}
+
+.table-wrap{
+  width:100%;
+  overflow-x:auto;
+  margin-top:12px;
+  border-radius:14px;
+}
+
+table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border-radius:14px;
+  border:1px solid var(--border);
+  background:var(--table-bg);
+  font-size:14px;
+  overflow:hidden;
+}
+
+.table-wrap table{
+  min-width:760px;
+}
+
+.n5-table table{
+  min-width:0;
+  font-size:11px;
+}
+
+.n5-table th,
+.n5-table td{
+  padding:6px 6px;
+  white-space:nowrap;
+}
+
+.n30-table table{
+  min-width:0;
+}
+
+.n30-table th,
+.n30-table td{
+  padding:9px 10px;
+}
+
+th,td{
+  padding:10px 12px;
+  border-bottom:1px solid var(--border);
+  text-align:center;
+}
+
+th{
+  background:var(--table-head);
+}
+
+tr:last-child td{border-bottom:0}
+
+.best{
+  color:var(--text);
+  font-weight:700;
+}
+
+.note{
+  color:var(--muted);
+  font-size:13px;
+  margin-top:10px;
+}
+
+.citation-box{
+  position:relative;
+  background:var(--citation-bg);
+  border-radius:10px;
+  padding:16px;
+  margin-top:10px;
+  overflow-x:auto;
+  border:1px solid var(--border);
+}
+
+.citation-box pre{
+  margin:0;
+  padding-right:84px;
+  color:var(--citation-text);
+  font-size:14px;
+}
+
+.copy-citation{
+  position:absolute;
+  right:12px;
+  top:12px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  background:rgba(255,255,255,.08);
+  color:var(--text);
+  padding:6px 10px;
+  font-size:12px;
+  cursor:pointer;
+}
+
+.link-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:10px;
+  margin-top:12px;
+}
+
+.link-card{
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px;
+  background:var(--figure-bg);
+}
+
+footer{
+  margin-top:30px;
+  padding-top:18px;
+  border-top:1px solid var(--border);
+  text-align:center;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.topbar,
+.hero,
+.grid,
+footer{
+  width:100%;
+}
+
+html, body{
+  min-width:1200px;
+}
+
+body{
+  overflow-x:auto;
+}
+</style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <button class="theme-switch" id="themeToggle" aria-label="Toggle theme" type="button">
+        <span class="switch-track"></span>
+        <span class="switch-thumb"></span>
+        <span class="switch-labels">
+          <span class="label-dark">Dark</span>
+          <span class="label-light">Light</span>
+        </span>
+      </button>
+    </div>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          GenPD project page
+          <span class="status">STATUS: manuscript</span>
+        </div>
+
+        <h1>Towards Generative Predictive Display for Vision-Based Teleoperation: A Zero-Shot Benchmark of Off-the-Shelf Video Models</h1>
+
+        <p class="subtitle">
+          A zero-shot evaluation of modern generative video models and simple short-horizon predictors for latency-sensitive teleoperation.
+        </p>
+
+        <div class="authors">
+          <strong>Aws Khalil</strong> &middot; <strong>Jaerock Kwon</strong>
+        </div>
+
+        <div class="affiliation">
+          Bio-Inspired Machine Intelligence (BIMI) Lab, University of Michigan &ndash; Dearborn
+        </div>
+
+        <div class="hero-buttons">
+          <a class="btn" href="https://github.com/bimilab/paper-GenPD"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18 2 12l6-6"/><path d="m16 6 6 6-6 6"/><path d="m14 4-4 16"/></svg>Code &amp; Docs</a>
+          <a class="btn" href="#results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 4-6"/></svg>Results</a>
+          <a class="btn" href="#reproduction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v6h6"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>Reproduction</a>
+          <a class="btn" href="#citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h6v6H9c0 2 1 3.5 3 4.5"/><path d="M15 7h6v6h-4c0 2 1 3.5 3 4.5"/></svg>Citation</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Research Overview</h2></div>
+        <p style="margin:8px 0 0">
+          <b>Problem.</b> Vision-based teleoperation suffers from stale visual feedback when communication latency delays the operator's view of the remote scene.
+        </p>
+        <p style="margin:8px 0 0">
+          <b>Question.</b> Can current off-the-shelf generative video models provide sufficiently accurate and computationally efficient short-horizon predictions for predictive display?
+        </p>
+        <div class="divider"></div>
+        <p style="margin:0">
+          The benchmark uses a two-stage design: an initial N=5 five-model generator comparison followed by an expanded N=30 validation comparing LTX-2B with Persistence and corrected 9-frame History Farneback. The lowest-error generator in the initial benchmark, LTX-2B, is still outperformed on average by Persistence and History Farneback in the expanded N=30 validation.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Benchmark Design</h2></div>
+        <div class="pill-row">
+          <div class="pill-box"><div class="pill-title">Original benchmark</div><div class="pill-text">N=5 logical clips</div></div>
+          <div class="pill-box"><div class="pill-title">Scene</div><div class="pill-text">Town01</div></div>
+          <div class="pill-box"><div class="pill-title">Source rate</div><div class="pill-text">15 FPS</div></div>
+          <div class="pill-box"><div class="pill-title">Original protocol</div><div class="pill-text">9 observed + 8 future</div></div>
+          <div class="pill-box"><div class="pill-title">Original scope</div><div class="pill-text">5 generators, 2 resolutions</div></div>
+          <div class="pill-box"><div class="pill-title">Expanded validation</div><div class="pill-text">N=30 clips</div></div>
+          <div class="pill-box"><div class="pill-title">Expanded sampling</div><div class="pill-text">3 sequences, 10 clips each</div></div>
+          <div class="pill-box"><div class="pill-title">Expanded methods</div><div class="pill-text">Persistence, History Farneback, LTX-2B</div></div>
+        </div>
+        <p class="note">
+          The expanded validation uses 512x320 clips. Evaluation reports MAD, N=30 SSIM, paired clip-level differences, t-based 95% confidence intervals, and runtime characterization.
+        </p>
+      </div>
+
+      <div class="results-two-column" id="results">
+        <div class="card">
+          <div class="section-title"><span class="dot"></span><h2 style="margin:0">Initial Five-Model Benchmark</h2></div>
+          <div class="table-wrap n5-table">
+            <table aria-label="Initial N=5 aggregate generator results">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Resolution</th>
+                  <th>MAD</th>
+                  <th>Sec/Frame</th>
+                  <th>Rollout (s)</th>
+                  <th>VRAM (GB)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>LTX 13B</td><td>256x160</td><td>22.34</td><td>3.73</td><td>29.86</td><td>46.68</td></tr>
+                <tr><td>LTX 13B</td><td>512x320</td><td>19.57</td><td>3.85</td><td>30.81</td><td>46.68</td></tr>
+                <tr><td>LTX 2B</td><td>256x160</td><td>14.23</td><td>3.12</td><td>24.95</td><td>25.97</td></tr>
+                <tr><td>LTX 2B</td><td>512x320</td><td>11.55</td><td>3.17</td><td>25.38</td><td>25.97</td></tr>
+                <tr><td>SVD 1.1</td><td>256x160</td><td>78.68</td><td>1.31</td><td>10.45</td><td>3.15</td></tr>
+                <tr><td>SVD 1.1</td><td>512x320</td><td>83.24</td><td>1.54</td><td>12.36</td><td>3.44</td></tr>
+                <tr><td>Wan I2V 1.3B</td><td>256x160</td><td>26.90</td><td>2.65</td><td>21.16</td><td>10.80</td></tr>
+                <tr><td>Wan I2V 1.3B</td><td>512x320</td><td>23.52</td><td>2.92</td><td>23.32</td><td>10.80</td></tr>
+                <tr><td>Wan VACE 1.3B</td><td>256x160</td><td>89.42</td><td>2.54</td><td>20.30</td><td>11.70</td></tr>
+                <tr><td>Wan VACE 1.3B</td><td>512x320</td><td>32.08</td><td>3.82</td><td>30.53</td><td>13.58</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">
+            Values are rounded from the frozen aggregate CSV. Rollout time is computed as 8 predicted frames times the reported seconds per rollout frame.
+          </p>
+          <div class="figure">
+            <img src="images/performance_tradeoff.png" alt="Original benchmark aggregate MAD and inference-time tradeoff" />
+            <div class="figcap">
+              Aggregate MAD and inference-time tradeoff across the initial benchmark. LTX-2B achieves the lowest error among the evaluated generators, while all generators exceed the source-frame latency target.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title"><span class="dot"></span><h2 style="margin:0">Temporal Behavior</h2></div>
+          <div class="figure">
+            <img src="images/original_temporal_error.png" alt="Original benchmark per-step MAD" />
+            <div class="figcap">
+              Per-step MAD across the original benchmark. Different generators exhibit different temporal failure modes; LTX shows comparatively modest drift, while SVD can lose scene structure despite its aggregate MAD behavior.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-two-column">
+        <div class="card">
+          <div class="section-title"><span class="dot"></span><h2 style="margin:0">Expanded Temporal Error</h2></div>
+          <div class="figure">
+            <img src="images/n30_temporal_mad.png" alt="Expanded N=30 per-step MAD with confidence intervals" />
+            <div class="figcap">
+              Per-step MAD with 95% confidence intervals in the expanded validation. History Farneback is lowest at every horizon, Persistence is second, and LTX-2B is highest among the three throughout the rollout.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title"><span class="dot"></span><h2 style="margin:0">Expanded N=30 Baseline Validation</h2></div>
+          <div class="table-wrap n30-table">
+            <table aria-label="Expanded N=30 aggregate baseline validation">
+              <thead>
+                <tr>
+                  <th>Method</th>
+                  <th>N</th>
+                  <th>MAD &darr;</th>
+                  <th>SSIM &uarr;</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Persistence</td><td>30</td><td>8.60</td><td>0.834</td></tr>
+                <tr><td>History Farneback (9-frame)</td><td>30</td><td class="best">6.83</td><td class="best">0.853</td></tr>
+                <tr><td>LTX-2B</td><td>30</td><td>10.19</td><td>0.779</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">
+            History Farneback achieves the lowest average MAD and highest SSIM, Persistence also outperforms LTX-2B on average, and the initial LTX-2B advantage among generators does not generalize to the expanded baseline comparison.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Original Generator Comparison</h2></div>
+        <div class="figure large">
+          <img src="images/original_qualitative.png" alt="Representative original five-model qualitative rollout" />
+          <div class="figcap">
+            One representative rollout from the initial five-model benchmark, illustrating visual differences across model families. The example is qualitative context and does not by itself establish the aggregate ranking.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Expanded Baseline Comparison</h2></div>
+        <div class="figure large">
+          <img src="images/n30_qualitative.png" alt="Expanded N=30 qualitative baseline comparison" />
+          <div class="figcap">
+            Rows compare GT, Persistence, History Farneback, and LTX-2B. The clip was selected using a deterministic q25 paired-difference rule, so the example is tied to numerical criteria rather than visual cherry-picking.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Paired N=30 Comparison</h2></div>
+        <p class="note" style="margin-top:8px">
+          Differences are LTX-2B minus baseline. For MAD, positive differences favor the baseline. For SSIM, negative differences favor the baseline. Wins report clips where LTX-2B is better under the metric direction.
+        </p>
+        <div class="table-wrap">
+          <table aria-label="Paired N=30 LTX-2B baseline comparisons">
+            <thead>
+              <tr>
+                <th>Comparison</th>
+                <th>Metric</th>
+                <th>Mean Difference</th>
+                <th>95% CI</th>
+                <th>LTX Wins</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>LTX-2B vs Persistence</td><td>MAD</td><td>+1.59</td><td>[+0.40, +2.79]</td><td>12/30</td></tr>
+              <tr><td>LTX-2B vs Persistence</td><td>SSIM</td><td>-0.055</td><td>[-0.081, -0.028]</td><td>11/30</td></tr>
+              <tr><td>LTX-2B vs History Farneback</td><td>MAD</td><td>+3.36</td><td>[+2.58, +4.14]</td><td>2/30</td></tr>
+              <tr><td>LTX-2B vs History Farneback</td><td>SSIM</td><td>-0.074</td><td>[-0.096, -0.052]</td><td>4/30</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Runtime and Deployment Context</h2></div>
+        <table aria-label="Runtime and deployment context">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Metric</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Source video</td><td>Source rate</td><td>15 FPS</td></tr>
+            <tr><td>Source video</td><td>Frame interval</td><td>approximately 66.7 ms</td></tr>
+            <tr><td>Prediction horizon</td><td>Eight-frame temporal horizon</td><td>approximately 533 ms</td></tr>
+            <tr><td>History Farneback</td><td>CPU OpenCV rollout</td><td>approximately 0.79 s / 8-frame rollout</td></tr>
+            <tr><td>LTX-2B</td><td>RTX 6000 Ada rollout</td><td>approximately 23.5 s / 8-frame rollout</td></tr>
+          </tbody>
+        </table>
+        <p class="note">
+          These measurements characterize the tested implementations and are not a hardware-normalized efficiency comparison. The eight-frame horizon describes the prediction window, not a universal frame-throughput budget.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Key Takeaways</h2></div>
+        <ul style="margin:8px 0 0; color:var(--muted)">
+          <li>LTX-2B is the lowest-error generator in the initial benchmark.</li>
+          <li>Increasing generative model scale does not improve short-horizon prediction in this comparison.</li>
+          <li>In N=30, simple persistence and history-aware optical-flow baselines outperform LTX-2B on average.</li>
+          <li>None of the evaluated implementations satisfies both predictive-fidelity and latency requirements in this Town01 zero-shot, open-loop setting.</li>
+        </ul>
+      </div>
+
+      <div class="card" id="reproduction">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Code and Reproduction</h2></div>
+        <p class="note" style="margin-top:8px">
+          The repository includes benchmark code, model configs, exact clip and matrix manifests, frozen metric artifacts, baseline implementations, tests, and reproduction documentation.
+        </p>
+        <div class="link-grid">
+          <a class="link-card" href="README.md"><b>README.md</b><br><span class="note">Repository overview and quickstart.</span></a>
+          <a class="link-card" href="docs/SETUP.md"><b>SETUP.md</b><br><span class="note">Installation and environment preparation.</span></a>
+          <a class="link-card" href="docs/DATA.md"><b>DATA.md</b><br><span class="note">Data assumptions and clip-bank layout.</span></a>
+          <a class="link-card" href="docs/MODELS.md"><b>MODELS.md</b><br><span class="note">Model configuration notes.</span></a>
+          <a class="link-card" href="docs/EVALUATION.md"><b>EVALUATION.md</b><br><span class="note">Metrics, pairing, and runtime interpretation.</span></a>
+          <a class="link-card" href="docs/REPRODUCTION.md"><b>REPRODUCTION.md</b><br><span class="note">Reproduction levels and commands.</span></a>
+          <a class="link-card" href="docs/ARTIFACTS.md"><b>ARTIFACTS.md</b><br><span class="note">Frozen CSV/JSON artifact descriptions.</span></a>
+        </div>
+      </div>
+
+      <div class="card" id="citation">
+        <div class="section-title"><span class="dot"></span><h2 style="margin:0">Citation</h2></div>
+        <p class="note" style="margin-top:8px">
+          Manuscript/pre-publication citation. Paper link forthcoming.
+        </p>
+        <div class="citation-box">
+          <button class="copy-citation" id="copyCitation" type="button">Copy</button>
+<pre id="citationText">@article{khalil2026towards,
+  title={Towards Generative Predictive Display for Vision-Based Teleoperation: A Zero-Shot Benchmark of Off-the-Shelf Video Models},
+  author={Khalil, Aws and Kwon, Jaerock},
+  journal={arXiv preprint arXiv:2605.09670},
+  year={2026}
+}</pre>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      GenPD project page &middot; Bio-Inspired Machine Intelligence (BIMI) Lab, University of Michigan &ndash; Dearborn
+    </footer>
+  </div>
+
+<script>
+const toggle = document.getElementById("themeToggle");
+const root = document.documentElement;
+const stored = localStorage.getItem("theme");
+if (stored === "dark" || stored === "light") {
+  root.setAttribute("data-theme", stored);
+}
+toggle.addEventListener("click", () => {
+  const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+  root.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+});
+const copyButton = document.getElementById("copyCitation");
+const citationText = document.getElementById("citationText");
+if (copyButton && citationText) {
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(citationText.innerText);
+      copyButton.textContent = "Copied";
+      setTimeout(() => { copyButton.textContent = "Copy"; }, 1400);
+    } catch (error) {
+      copyButton.textContent = "Select";
+      setTimeout(() => { copyButton.textContent = "Copy"; }, 1400);
+    }
+  });
+}
+</script>
+</body>
+</html>

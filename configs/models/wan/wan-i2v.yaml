@@ -1,0 +1,14 @@
+model_family: wan
+wan_task: i2v
+model_id: engineerA314/Wan2.1-Fun-V1.1-1.3B-InP-Diffusers
+torch_dtype: bfloat16
+
+# Wan I2V is a single-image-conditioned baseline. The wrapper receives the same
+# 9-frame conditioning clip as every model, selects only the final frame (I_9),
+# and returns the next 8 rollout frames for the common benchmark protocol.
+num_inference_steps: 30
+guidance_scale: 5.0
+output_type: pil
+enable_model_cpu_offload: true
+enable_sequential_cpu_offload: false
+negative_prompt: "static, blurred, low quality, overexposed, subtitles, worst quality, JPEG artifacts, distorted motion"

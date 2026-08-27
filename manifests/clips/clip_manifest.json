@@ -1,0 +1,262 @@
+[
+  {
+    "clip_id": "clip_Town01_150_166_fps15_cond9_gt8_res256x160",
+    "clip_resolution": "256x160",
+    "conditioning": {
+      "end": 158,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 150,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 166,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 159,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip A",
+    "resize_height": 160,
+    "resize_width": 256,
+    "sequence_end": 166,
+    "sequence_start": 150,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_150_166_fps15_cond9_gt8_res512x320",
+    "clip_resolution": "512x320",
+    "conditioning": {
+      "end": 158,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 150,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 166,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 159,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip A",
+    "resize_height": 320,
+    "resize_width": 512,
+    "sequence_end": 166,
+    "sequence_start": 150,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_220_236_fps15_cond9_gt8_res256x160",
+    "clip_resolution": "256x160",
+    "conditioning": {
+      "end": 228,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 220,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 236,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 229,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip B",
+    "resize_height": 160,
+    "resize_width": 256,
+    "sequence_end": 236,
+    "sequence_start": 220,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_220_236_fps15_cond9_gt8_res512x320",
+    "clip_resolution": "512x320",
+    "conditioning": {
+      "end": 228,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 220,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 236,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 229,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip B",
+    "resize_height": 320,
+    "resize_width": 512,
+    "sequence_end": 236,
+    "sequence_start": 220,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_300_316_fps15_cond9_gt8_res256x160",
+    "clip_resolution": "256x160",
+    "conditioning": {
+      "end": 308,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 300,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 316,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 309,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip C",
+    "resize_height": 160,
+    "resize_width": 256,
+    "sequence_end": 316,
+    "sequence_start": 300,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_300_316_fps15_cond9_gt8_res512x320",
+    "clip_resolution": "512x320",
+    "conditioning": {
+      "end": 308,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 300,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 316,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 309,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip C",
+    "resize_height": 320,
+    "resize_width": 512,
+    "sequence_end": 316,
+    "sequence_start": 300,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_420_436_fps15_cond9_gt8_res256x160",
+    "clip_resolution": "256x160",
+    "conditioning": {
+      "end": 428,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 420,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 436,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 429,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip D",
+    "resize_height": 160,
+    "resize_width": 256,
+    "sequence_end": 436,
+    "sequence_start": 420,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_420_436_fps15_cond9_gt8_res512x320",
+    "clip_resolution": "512x320",
+    "conditioning": {
+      "end": 428,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 420,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 436,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 429,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip D",
+    "resize_height": 320,
+    "resize_width": 512,
+    "sequence_end": 436,
+    "sequence_start": 420,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_520_536_fps15_cond9_gt8_res256x160",
+    "clip_resolution": "256x160",
+    "conditioning": {
+      "end": 528,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 520,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 536,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 529,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip E",
+    "resize_height": 160,
+    "resize_width": 256,
+    "sequence_end": 536,
+    "sequence_start": 520,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  },
+  {
+    "clip_id": "clip_Town01_520_536_fps15_cond9_gt8_res512x320",
+    "clip_resolution": "512x320",
+    "conditioning": {
+      "end": 528,
+      "frames_txt": "conditioning_frames.txt",
+      "num_frames": 9,
+      "start": 520,
+      "video_path": "conditioning.mp4"
+    },
+    "fps": 15,
+    "ground_truth": {
+      "end": 536,
+      "frames_txt": "ground_truth_frames.txt",
+      "num_frames": 8,
+      "start": 529,
+      "video_path": "ground_truth.mp4"
+    },
+    "notes": "Starter clip E",
+    "resize_height": 320,
+    "resize_width": 512,
+    "sequence_end": 536,
+    "sequence_start": 520,
+    "source_image_dir": "${GENPD_DATA_ROOT}/Town01/0000/image",
+    "town": "Town01"
+  }
+]

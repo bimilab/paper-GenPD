@@ -1,0 +1,34 @@
+# Local repository and agent state
+.git/
+.codex/
+.agents/
+
+# Python environments and caches
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated local outputs
+logs/
+results/
+clip_bank/
+outputs/
+
+# Large generated media and model weights
+*.mp4
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Local sensitive files
+.env
+.env.*
+*token*
+*secret*
+*credential*
+*.pem
+*.key

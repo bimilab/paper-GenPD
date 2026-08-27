@@ -1,0 +1,127 @@
+{
+  "ltx_win_clip": "clip_Town01_2017_2033_fps15_cond9_gt8_res512x320",
+  "paired_differences": [
+    {
+      "clip_id": "clip_Town01_1121_1137_fps15_cond9_gt8_res512x320",
+      "diff": 1.2200374603271484
+    },
+    {
+      "clip_id": "clip_Town01_1138_1154_fps15_cond9_gt8_res512x320",
+      "diff": 4.618561625480652
+    },
+    {
+      "clip_id": "clip_Town01_1155_1171_fps15_cond9_gt8_res512x320",
+      "diff": 3.418445587158203
+    },
+    {
+      "clip_id": "clip_Town01_1569_1585_fps15_cond9_gt8_res512x320",
+      "diff": 4.330049395561218
+    },
+    {
+      "clip_id": "clip_Town01_1586_1602_fps15_cond9_gt8_res512x320",
+      "diff": 5.862716794013977
+    },
+    {
+      "clip_id": "clip_Town01_1603_1619_fps15_cond9_gt8_res512x320",
+      "diff": 4.0571229457855225
+    },
+    {
+      "clip_id": "clip_Town01_2017_2033_fps15_cond9_gt8_res512x320",
+      "diff": -1.9539260864257812
+    },
+    {
+      "clip_id": "clip_Town01_2034_2050_fps15_cond9_gt8_res512x320",
+      "diff": 5.871710538864136
+    },
+    {
+      "clip_id": "clip_Town01_2051_2067_fps15_cond9_gt8_res512x320",
+      "diff": 4.4621206521987915
+    },
+    {
+      "clip_id": "clip_Town01_224_240_fps15_cond9_gt8_res512x320",
+      "diff": 5.249744415283203
+    },
+    {
+      "clip_id": "clip_Town01_241_257_fps15_cond9_gt8_res512x320",
+      "diff": 4.193769693374634
+    },
+    {
+      "clip_id": "clip_Town01_2466_2482_fps15_cond9_gt8_res512x320",
+      "diff": 4.588123321533203
+    },
+    {
+      "clip_id": "clip_Town01_2483_2499_fps15_cond9_gt8_res512x320",
+      "diff": 4.823875427246094
+    },
+    {
+      "clip_id": "clip_Town01_2500_2516_fps15_cond9_gt8_res512x320",
+      "diff": 3.676785469055176
+    },
+    {
+      "clip_id": "clip_Town01_258_274_fps15_cond9_gt8_res512x320",
+      "diff": 0.9047727584838867
+    },
+    {
+      "clip_id": "clip_Town01_2914_2930_fps15_cond9_gt8_res512x320",
+      "diff": 3.768798589706421
+    },
+    {
+      "clip_id": "clip_Town01_2931_2947_fps15_cond9_gt8_res512x320",
+      "diff": 4.427510023117065
+    },
+    {
+      "clip_id": "clip_Town01_2948_2964_fps15_cond9_gt8_res512x320",
+      "diff": 5.068230628967285
+    },
+    {
+      "clip_id": "clip_Town01_3363_3379_fps15_cond9_gt8_res512x320",
+      "diff": 4.1999751329422
+    },
+    {
+      "clip_id": "clip_Town01_3380_3396_fps15_cond9_gt8_res512x320",
+      "diff": 0.06428909301757812
+    },
+    {
+      "clip_id": "clip_Town01_3397_3413_fps15_cond9_gt8_res512x320",
+      "diff": 3.70499324798584
+    },
+    {
+      "clip_id": "clip_Town01_3811_3827_fps15_cond9_gt8_res512x320",
+      "diff": 3.1158063411712646
+    },
+    {
+      "clip_id": "clip_Town01_3828_3844_fps15_cond9_gt8_res512x320",
+      "diff": 4.670052528381348
+    },
+    {
+      "clip_id": "clip_Town01_3845_3861_fps15_cond9_gt8_res512x320",
+      "diff": 4.333894848823547
+    },
+    {
+      "clip_id": "clip_Town01_4259_4275_fps15_cond9_gt8_res512x320",
+      "diff": 2.445794105529785
+    },
+    {
+      "clip_id": "clip_Town01_4276_4292_fps15_cond9_gt8_res512x320",
+      "diff": 2.12076473236084
+    },
+    {
+      "clip_id": "clip_Town01_4293_4309_fps15_cond9_gt8_res512x320",
+      "diff": 2.7632479667663574
+    },
+    {
+      "clip_id": "clip_Town01_672_688_fps15_cond9_gt8_res512x320",
+      "diff": -3.0283098220825195
+    },
+    {
+      "clip_id": "clip_Town01_689_705_fps15_cond9_gt8_res512x320",
+      "diff": 4.670618057250977
+    },
+    {
+      "clip_id": "clip_Town01_706_722_fps15_cond9_gt8_res512x320",
+      "diff": 3.1541199684143066
+    }
+  ],
+  "selection_rule": "typical is closest to median LTX-2B minus history-Farneback MAD difference; optional LTX-win clip is closest to median among clips where LTX-2B beats history Farneback on MAD",
+  "typical_clip": "clip_Town01_1603_1619_fps15_cond9_gt8_res512x320"
+}

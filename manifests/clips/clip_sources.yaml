@@ -1,0 +1,48 @@
+default_fps: 15
+
+target_resolutions:
+  - width: 256
+    height: 160
+  - width: 512
+    height: 320
+
+clips:
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 150
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: Starter clip A
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 220
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: Starter clip B
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 300
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: Starter clip C
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 420
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: Starter clip D
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 520
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: Starter clip E

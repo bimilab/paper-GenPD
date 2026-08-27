@@ -1,0 +1,31 @@
+output_stem: experiment_matrix_ltx
+
+global:
+  output_root: results
+  compare: true
+  compare_with_difference: true
+  prompt: driving forward on a road
+  seed: 171198
+  conditioning_length: 9
+  prediction_horizon: 8
+
+matrix:
+  models:
+    - configs/models/ltx/ltx-2b.yaml
+  resolutions:
+    - height: 160
+      width: 256
+    - height: 320
+      width: 512
+  num_frames:
+    - 17
+  prompt:
+    - driving forward on a road
+  compare:
+    - true
+  compare_with_difference:
+    - true
+
+filters:
+  towns:
+    - Town01

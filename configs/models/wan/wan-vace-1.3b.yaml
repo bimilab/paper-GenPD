@@ -1,0 +1,17 @@
+model_family: wan
+wan_task: vace
+model_id: Wan-AI/Wan2.1-VACE-1.3B-diffusers
+torch_dtype: bfloat16
+vae_torch_dtype: float32
+
+# Wan VACE is a masked video-conditioned baseline. The wrapper places the 9
+# conditioning frames in a 17-frame video canvas, masks those frames as known,
+# and asks Wan to generate the 8 future frames.
+num_inference_steps: 30
+guidance_scale: 5.0
+conditioning_scale: 1.0
+flow_shift: 3.0
+placeholder_rgb: 128
+output_type: pil
+enable_model_cpu_offload: true
+negative_prompt: "Bright tones, overexposed, static, blurred details, subtitles, worst quality, low quality, JPEG artifacts, distorted motion, deformed objects"

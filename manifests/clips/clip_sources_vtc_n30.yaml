@@ -1,0 +1,225 @@
+default_fps: 15
+
+target_resolutions:
+  - width: 512
+    height: 320
+
+# Deterministic VTC N=30 expansion:
+# - 10 clips from each local Town01 source sequence.
+# - Starts are evenly spaced across the valid 0..4483 range, using bin centers
+#   for 0000 and fixed +17/+34 frame offsets for 0001/0002 to keep clip IDs
+#   unique under the existing clip_id schema.
+# - No model outputs or metrics were used to choose these clips.
+clips:
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 224
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=01
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 672
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=02
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 1121
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=03
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 1569
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=04
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 2017
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=05
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 2466
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=06
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 2914
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=07
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 3363
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=08
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 3811
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=09
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0000/image
+    sequence_start: 4259
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0000 bin=10
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 241
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=01
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 689
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=02
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 1138
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=03
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 1586
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=04
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 2034
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=05
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 2483
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=06
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 2931
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=07
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 3380
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=08
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 3828
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=09
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0001/image
+    sequence_start: 4276
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0001 bin=10
+
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 258
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=01
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 706
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=02
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 1155
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=03
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 1603
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=04
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 2051
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=05
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 2500
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=06
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 2948
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=07
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 3397
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=08
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 3845
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=09
+  - town: Town01
+    source_image_dir: ${GENPD_DATA_ROOT}/Town01/0002/image
+    sequence_start: 4293
+    cond_frames: 9
+    gt_frames: 8
+    fps: 15
+    notes: vtc_n30 source_sequence=0002 bin=10
